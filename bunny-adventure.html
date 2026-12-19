@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bunny Adventure | My Class Website</title>
+
+  <link rel="stylesheet" href="bunny-adventure.css">
+  <script src="bunny-adventure.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="site-name" href="home.html">
+      Ioanna's Website ✿
+    </a>
+
+    <nav class="main-nav">
+      <a href="assignment-1.html">Assignment 1</a>
+      <a href="assignment-2.html">Assignment 2</a>
+      <a href="assignment-3.html">Assignment 3</a>
+      <a href="assignment-4.html">Assignment 4</a>
+      <a href="assignment-5.html">Assignment 5</a>
+          <a href="bunny-adventure.html" aria-current="page" >Bunny Adventure</a>
+
+      <a class="reflection-link" href="reflections.html">Reflections</a>
+    </nav>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="assignment-page">
+
+   <!--   <p class="eyebrow">class assignments · 02</p>
+
+    <h1>Image Map</h1>
+
+    <p class="page-intro">
+      Explore my image map by clicking on different areas of the image!
+    </p> -->
+
+<!-- IMAGE MAP -->
+<section class="assignment-content">
+
+<div class="image-frame">
+
+  <img
+    id="bunny-image"
+    src="bunnystart.PNG"
+    alt="Bunny image map"
+    usemap="#image-map"
+    class="assignment-image"
+  >
+
+  <map name="image-map">
+    <area
+      id="bunny-door"
+      target="_self"
+      alt="Enter through the door"
+      title="Enter through the door"
+      href="doors.html"
+      coords="1138,566,1826,1396"
+      data-original-coords="1138,566,1826,1396"
+      shape="rect"
+    >
+  </map>
+
+</div>
+
+
+</section>    <a class="back-link" href="home.html">
+      ← Back to home
+    </a>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>made with ♡ <span id="year"></span></p>
+  </footer>
+
+</body>
+</html>
